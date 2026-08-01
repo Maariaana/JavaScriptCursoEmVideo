@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Valores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Listando valores</h1>
+    </header>
+    <section>
+        <div>
+            Adicione um valor entre 1 e 100: <br>
+            <input type="number" id="num" placeholder="Digite um número">
+            <input type="button" value="Adicionar" onclick="adicionar()">
+        </div>
+        <div>
+            <select name="listaValores" id="selValor" size="10"></select>
+            <option id="numeros"></option>
+
+            <input type="button" value="Finalizar" onclick="finalizar()">
+
+            <p id="res"></p>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2026. Todos os direitos reservados ao Bolsonaro.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
